@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_topic"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/surface"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tv_topic_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧪"
+            android:textSize="48sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tv_topic_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Food Additives"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/onSurface"
+            android:gravity="center"
+            android:fontFamily="@font/roboto"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tv_topic_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn about common food additives, their purposes, and potential health effects"
+            android:textSize="12sp"
+            android:textColor="@color/onSurfaceVariant"
+            android:gravity="center"
+            android:fontFamily="@font/roboto"
+            android:lineSpacingExtra="2dp" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView> 

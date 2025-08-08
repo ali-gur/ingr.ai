@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#388E3C</color>
+    <color name="primaryContainer">#C8E6C9</color>
+    <color name="onPrimaryContainer">#1B5E20</color>
+    <color name="secondary">#FFA000</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#FFECB3</color>
+    <color name="onSecondaryContainer">#FF6F00</color>
+    <color name="background">#FAFAFA</color>
+    <color name="onBackground">#212121</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#212121</color>
+    <color name="error">#D32F2F</color>
+    <color name="onError">#FFFFFF</color>
+    <!-- Ingredient warning colors - Green and Yellow theme -->
+    <color name="ingredient_safe">#388E3C</color>
+    <color name="ingredient_caution">#FFA000</color>
+    <color name="ingredient_danger">#E65100</color>
+    <color name="ingredient_unknown">#616161</color>
+    <color name="colorPrimary">#388E3C</color>
+    <color name="onSurfaceVariant">#757575</color>
+    <color name="errorContainer">#FFCDD2</color>
+    <color name="chip_background_color">#F5F5F5</color>
+    <color name="surfaceVariant">#F5F5F5</color>
+    <color name="outline">#E0E0E0</color>
+    <color name="onPrimary">#FFFFFF</color>
+    
+    <!-- Clean green and yellow theme colors -->
+    <color name="accent_yellow">#FFD54F</color>
+    <color name="accent_yellow_dark">#FFA000</color>
+    <color name="onAccent">#1A1A1A</color>
+    <color name="button_bg">#FFFFFF</color>
+    <color name="button_outline_color">#FFD54F</color>
+</resources>

@@ -1,0 +1,11 @@
+# Gemini API Key Configuration Template
+# 
+# Instructions:
+# 1. Copy this file to: app/src/main/res/raw/local.properties
+# 2. Get your API key from: https://makersuite.google.com/app/apikey
+# 3. Replace YOUR_GEMINI_API_KEY_HERE with your actual API key
+#
+# Format: gemini_api_key=YOUR_ACTUAL_KEY
+# Example: gemini_api_key=AIzaSyABC123def456...
+
+gemini_api_key=YOUR_GEMINI_API_KEY_HERE

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_essay"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/surface"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_essay_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Understanding Food Additives: A Complete Guide"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/onSurface"
+            android:fontFamily="@font/roboto"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tv_essay_author"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="By Dr. Sarah Johnson"
+            android:textSize="14sp"
+            android:textColor="@color/primary"
+            android:fontFamily="@font/roboto"
+            android:layout_marginBottom="4dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tv_reading_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="8 min read"
+                android:textSize="12sp"
+                android:textColor="@color/onSurfaceVariant"
+                android:fontFamily="@font/roboto"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:id="@+id/tv_publish_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2024-01-15"
+                android:textSize="12sp"
+                android:textColor="@color/onSurfaceVariant"
+                android:fontFamily="@font/roboto" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView> 
